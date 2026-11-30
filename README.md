@@ -125,13 +125,15 @@ public class Developer {
 
 ---
 
-## 📈 Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayankbatra2007&bg_color=FFFFFF&color=333333&line=DC2626&point=EF4444&area=true&area_color=FEE2E2&hide_border=false&border_color=FECACA" width="100%"/>
+<img src="https://raw.githubusercontent.com/mayankbatra2007/mayankbatra2007/output/github-contribution-grid-snake.svg" width="100%"/>
 
 </div>
+
+---
 
 ---
 
