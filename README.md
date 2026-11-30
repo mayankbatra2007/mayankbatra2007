@@ -1,22 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:FFE4E4,100:DC2626&height=200&section=header&text=Mayank%20Batra&fontSize=50&fontColor=991B1B&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Developer&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:FFE4E4,100:DC2626&height=200&section=header&text=Mayank%20Batra&fontSize=50&fontColor=991B1B&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descAlignY=60&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Building+Projects+%F0%9F%9A%80;Learning+Backend+Development;Java+%7C+DSA+%7C+Web+Development;Consistency+beats+motivation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Building+Real+World+Projects;Learning+Backend+Development;DSA+%7C+Web+Development+%7C+Java" />
 
-<br/>
-
-<a href="https://github.com/mayankbatra2007">
-<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=DC2626"/>
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=DC2626"/>
-</a>
+<p>
+  <a href="https://github.com/mayankbatra2007">
+    <img src="https://img.shields.io/badge/GitHub-Profile-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 </div>
 
@@ -24,8 +22,8 @@
 
 ## 👨‍💻 About Me
 
-java
-public class Mayank {
+```java
+public class Developer {
 
     String name = "Mayank Batra";
     String role = "Computer Science Student";
@@ -37,25 +35,122 @@ public class Mayank {
         "AI & Data Science"
     };
 
-    String currentlyLearning = "Java, DSA & Backend Development";
+    String currentlyLearning = "Building and improving";
 
-    String motto = "Learn. Build. Improve.";
+    String motto = "Consistency beats motivation.";
 
 }
+```
 
-## 2. Fix these two links before committing
+---
 
-- `YOUR_LINKEDIN_URL` → replace with your LinkedIn profile link.
-- `YOUR_EMAIL` → replace with your email.
+<text color="#DC2626" weight="medium">Part 2 — Projects & GitHub Statistics</text>
 
-If your Mini Twitter repository URL is different, replace that too.
+Add this directly **below Part 1**.
 
-## 3. Why this fixes your screenshots
+```html
+---
 
-- <text color="#16A34A" weight="medium" inline>One continuous README</text> — no separate Part 1 and Part 2 to accidentally paste incorrectly.
-- <text color="#16A34A" weight="medium" inline>No instructional text inside the code</text> — only actual README content.
-- <text color="#16A34A" weight="medium" inline>Fixed HTML tags</text> — project cards and badges are properly closed.
-- <text color="#16A34A" weight="medium" inline>No DIL components</text> — removes the `<text color=...>` tags that GitHub cannot render.
-- <text color="#16A34A" weight="medium" inline>Consistent red and white theme</text> — badges, stats and banners all follow the same theme.
+## 🚀 Featured Projects
 
-<text color="#DC2626" weight="medium">Your repository is already the correct special profile repository. You don't need to create another one.</text>
+<table>
+<tr>
+<td width="50%">
+
+### 🐦 Mini Twitter REST API
+
+A beginner-friendly REST API application built using Node.js and Express.
+
+- Create posts
+- View all posts
+- View post details
+- Edit posts
+- Delete posts
+- UUID for unique IDs
+- In-memory array storage
+
+<a href="https://mini-twitter-jktq.onrender.com/posts">
+<img src="https://img.shields.io/badge/Live%20Demo-DC2626?style=for-the-badge&logo=render&logoColor=white"/>
+</a>
+
+<a href="YOUR_TWITTER_REPO_URL">
+<img src="https://img.shields.io/badge/Source%20Code-FFFFFF?style=for-the-badge&logo=github&logoColor=DC2626"/>
+</a>
+
+</td>
+
+<td width="50%">
+
+### 🍔 Food Ordering REST API
+
+A REST API project focused on practicing backend concepts and HTTP methods.
+
+- Menu management
+- Add items to orders
+- Update orders
+- Delete orders
+- Order management
+- REST API design
+- Postman testing
+
+<img src="https://img.shields.io/badge/Node.js-DC2626?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-FFFFFF?style=for-the-badge&logo=express&logoColor=DC2626"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankbatra2007&show_icons=true&theme=default&title_color=DC2626&icon_color=DC2626&text_color=333333&border_color=FECACA&bg_color=FFFFFF&hide_border=false" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankbatra2007&layout=compact&theme=default&title_color=DC2626&text_color=333333&border_color=FECACA&bg_color=FFFFFF" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=mayankbatra2007&theme=default&background=FFFFFF&border=FECACA&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=333333&currStreakNum=DC2626&sideNums=333333&dates=666666" />
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayankbatra2007&bg_color=FFFFFF&color=333333&line=DC2626&point=EF4444&area=true&area_color=FEE2E2&hide_border=false&border_color=FECACA" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 Profile Badges
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Developer-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Student-FFFFFF?style=flat-square&logo=academia&logoColor=DC2626"/>
+<img src="https://img.shields.io/badge/Learner-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Building%20Projects-FFFFFF?style=flat-square&logo=github&logoColor=DC2626"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learn. Build. Improve. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:FFE4E4,100:FFFFFF&height=120&section=footer"/>
+
+</div>
