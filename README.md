@@ -1,53 +1,160 @@
+
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:120303,50:6b0f0f,100:b91c1c&height=200&section=header&text=Mayank%20Batra&fontSize=55&fontColor=ffffff&fontAlignY=45&desc=Software%20Developer%20%7C%20Full%20Stack%20%26%20AI&descAlignY=72&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:FFE4E4,100:DC2626&height=200&section=header&text=Mayank%20Batra&fontSize=50&fontColor=991B1B&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descAlignY=60&descSize=18" width="100%"/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Building+Real+World+Projects;Learning+Backend+Development;DSA+%7C+Web+Development+%7C+Java" />
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=EAB308&center=true&vCenter=true&width=600&lines=%3E+turning+ideas+into+real+software;%3E+building+scalable+backend+APIs;%3E+solving+DSA+problems+in+Java" />
-
-<br/>
-
-<!-- Social Buttons -->
 <p>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LINKEDIN-B91C1C?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://github.com/mayankbatra2007">
+    <img src="https://img.shields.io/badge/GitHub-Profile-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/PORTFOLIO-B91C1C?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/EMAIL-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-</p>
-
-<!-- Tag Pills -->
-<p>
-  <img src="https://img.shields.io/badge/FULL%20STACK-18181B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DEVELOPMENT-F9A8D4?style=for-the-badge&logoColor=black" />
-  <img src="https://img.shields.io/badge/DSA%20%26%20JAVA-18181B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BACKEND%20APIS-F9A8D4?style=for-the-badge&logoColor=black" />
-  <img src="https://img.shields.io/badge/AI%20%26%20DATA-18181B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LEARNING-F9A8D4?style=for-the-badge&logoColor=black" />
 </p>
 
 </div>
 
 ---
 
-### 🧬 about
+## 👨‍💻 About Me
 
-```python
-mayank = {
-    "name":     "Mayank Batra",
-    "does":     "Full-stack web development and backend engineering",
-    "based":    "India 🇮🇳",
-    "builds":   "Modern web apps, RESTful APIs, and useful tools",
-    "focus":    ["Full Stack", "Data Structures & Algorithms", "AI/ML & Data Science"],
-    "projects": ["Flux", "ManifestoWatch", "Mini Twitter API", "Food Ordering API"],
-    "learning": "System design, scalable backend architecture, and AI/ML",
-    "mindset":  "Learn continuously. Build fearlessly. Improve always.",
-    "goal":     "Create technology that solves real-world problems",
+```java
+public class Developer {
+
+    String name = "Mayank Batra";
+    String role = "Computer Science Student";
+
+    String[] interests = {
+        "Software Development",
+        "Backend Development",
+        "Data Structures & Algorithms",
+        "AI & Data Science"
+    };
+
+    String currentlyLearning = "Building and improving";
+
+    String motto = "Consistency beats motivation.";
+
 }
+```
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🐦 Mini Twitter REST API</h3>
+
+<p>A beginner-friendly REST API application built using Node.js and Express.</p>
+
+<ul>
+<li>Create posts</li>
+<li>View all posts</li>
+<li>View post details</li>
+<li>Edit posts</li>
+<li>Delete posts</li>
+<li>UUID for unique IDs</li>
+<li>In-memory array storage</li>
+</ul>
+
+<a href="https://mini-twitter-jktq.onrender.com/posts">
+<img src="https://img.shields.io/badge/Live%20Demo-DC2626?style=for-the-badge&logo=render&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="YOUR_TWITTER_REPO_URL">
+<img src="https://img.shields.io/badge/Source%20Code-FFFFFF?style=for-the-badge&logo=github&logoColor=DC2626"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🍔 Food Ordering REST API</h3>
+
+<p>A REST API project focused on practicing backend concepts and HTTP methods.</p>
+
+<ul>
+<li>Menu management</li>
+<li>Add items to orders</li>
+<li>Update orders</li>
+<li>Delete orders</li>
+<li>Order management</li>
+<li>REST API design</li>
+<li>Postman testing</li>
+</ul>
+
+<img src="https://img.shields.io/badge/Node.js-DC2626?style=for-the-badge&logo=node.js&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Express-FFFFFF?style=for-the-badge&logo=express&logoColor=DC2626"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankbatra2007&show_icons=true&theme=default&title_color=DC2626&icon_color=DC2626&text_color=333333&border_color=FECACA&bg_color=FFFFFF&hide_border=false"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankbatra2007&layout=compact&theme=default&title_color=DC2626&text_color=333333&border_color=FECACA&bg_color=FFFFFF"/>
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=mayankbatra2007&theme=default&background=FFFFFF&border=FECACA&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&sideLabels=333333&currStreakNum=DC2626&sideNums=333333&dates=666666"/>
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayankbatra2007&bg_color=FFFFFF&color=333333&line=DC2626&point=EF4444&area=true&area_color=FEE2E2&hide_border=false&border_color=FECACA" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 Profile Badges
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Developer-DC2626?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/Student-FFFFFF?style=flat-square&logo=academia&logoColor=DC2626"/>
+
+<img src="https://img.shields.io/badge/Learner-DC2626?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/Building%20Projects-FFFFFF?style=flat-square&logo=github&logoColor=DC2626"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learn. Build. Improve. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,50:FFE4E4,100:FFFFFF&height=120&section=footer" width="100%"/>
+
+</div>
