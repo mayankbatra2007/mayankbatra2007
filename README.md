@@ -145,6 +145,9 @@ public class Developer {
 <a href="https://leetcode.com/u/mayankbatra2007/">
 <img src="https://leetcard.jacoblin.cool/mayankbatra2007?theme=light&font=Baloo&ext=contest" width="75%" />
 </a>
+<a href="https://takeuforward.org/profile/mayankbatra2007">
+  <img src="https://img.shields.io/badge/Take%20U%20Forward-DSA%20Profile-blue?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 
 </div>
 
