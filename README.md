@@ -126,6 +126,30 @@ public class Developer {
 
 ---
 
+---
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/mayankbatra2007/">
+<img src="https://img.shields.io/badge/LeetCode-DC2626?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+
+<a href="https://takeuforward.org/profile/mayankbatra2007">
+<img src="https://img.shields.io/badge/Take%20U%20Forward-FFFFFF?style=for-the-badge&logo=codeforces&logoColor=DC2626" />
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/mayankbatra2007/">
+<img src="https://leetcard.jacoblin.cool/mayankbatra2007?theme=light&font=Baloo&ext=contest" width="75%" />
+</a>
+
+</div>
+
+---
+
 
 
 ---
