@@ -45,6 +45,29 @@ public class Developer {
 
 ---
 
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+
+### Backend
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+### Database
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
@@ -71,7 +94,7 @@ public class Developer {
 
 <br/><br/>
 
-<a href="YOUR_TWITTER_REPO_URL">
+<a href="https://github.com/mayankbatra2007/Mini-Twitter">
 <img src="https://img.shields.io/badge/Source%20Code-FFFFFF?style=for-the-badge&logo=github&logoColor=DC2626"/>
 </a>
 
@@ -132,8 +155,6 @@ public class Developer {
 <img src="https://raw.githubusercontent.com/mayankbatra2007/mayankbatra2007/output/github-contribution-grid-snake.svg" width="100%"/>
 
 </div>
-
----
 
 ---
 
