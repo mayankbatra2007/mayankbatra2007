@@ -145,10 +145,6 @@ public class Developer {
 <a href="https://leetcode.com/u/mayankbatra2007/">
 <img src="https://leetcard.jacoblin.cool/mayankbatra2007?theme=light&font=Baloo&ext=contest" width="75%" />
 </a>
-<a href="https://takeuforward.org/">
-  <img src="https://tuf-stats.tashif.codes/mayankbatra2007/stats/svg?theme=light" width="75%" />
-</a>
-
 </div>
 
 ---
