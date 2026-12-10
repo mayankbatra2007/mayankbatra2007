@@ -126,15 +126,7 @@ public class Developer {
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mayankbatra2007&show_icons=true&theme=default&title_color=DC2626&icon_color=DC2626&text_color=333333&border_color=FECACA&bg_color=FFFFFF&hide_border=false"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankbatra2007&layout=compact&theme=default&title_color=DC2626&text_color=333333&border_color=FECACA&bg_color=FFFFFF"/>
-
-</div>
 
 ---
 
